@@ -1,6 +1,166 @@
 {
-  "updatedAt": "2026-11-30T15:16:40.258841+00:00",
+  "updatedAt": "2026-12-01T08:32:44.922942+00:00",
   "jobs": [
+    {
+      "id": "762ed13a452a",
+      "bank": "ING",
+      "title": "DevOps Engineer What's Next",
+      "location": "Netherlands, Amsterdam",
+      "level": "Not specified",
+      "published": "2026-11-30",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/devops-engineer-what-s-next/3121/47377049600",
+      "description": "Manages continuity of MicroFocus applications, develops and maintains COBOL/PL1 programs, and works with multidisciplinary teams in an Agile environment. Suits a DevOps engineer with 1+ year of experience in MicroFocus applications, COBOL, PL/1, and Agile organizations.",
+      "skills": [
+        "COBOL",
+        "PL/1",
+        "MicroFocus",
+        "Agile",
+        "DevOps",
+        "PowerShell"
+      ],
+      "source": "ING",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": "Manages continuity of MicroFocus applications, develops and maintains COBOL/PL1 programs, and works with multidisciplinary teams in an Agile environment. Suits a DevOps engineer with 1+ year of experience in MicroFocus applications, COBOL, PL/1, and Agile organizations.",
+      "facts": {
+        "seniority": null,
+        "posting_language": "en",
+        "dutch_required": null,
+        "visa_or_relocation_support": null,
+        "work_mode": "hybrid",
+        "salary": null,
+        "skills": [
+          "COBOL",
+          "PL/1",
+          "MicroFocus",
+          "Agile",
+          "DevOps",
+          "PowerShell"
+        ]
+      }
+    },
+    {
+      "id": "63618db2a808",
+      "bank": "ING",
+      "title": "Internship Risk Culture & Behavioural Risk",
+      "location": "Netherlands, Amsterdam",
+      "level": "intern",
+      "published": "2026-11-30",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-risk-culture-and-behavioural-risk/3121/47377049536",
+      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
+      "skills": [
+        "organizational psychology",
+        "quantitative data",
+        "qualitative data",
+        "English"
+      ],
+      "source": "ING",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {
+        "seniority": "intern",
+        "posting_language": "en",
+        "dutch_required": null,
+        "visa_or_relocation_support": null,
+        "work_mode": null,
+        "salary": null,
+        "skills": [
+          "organizational psychology",
+          "quantitative data",
+          "qualitative data",
+          "English"
+        ]
+      }
+    },
+    {
+      "id": "3002a25da6b6",
+      "bank": "ING",
+      "title": "Internship Risk Culture & Behavioural Risk-2",
+      "location": "Netherlands, Amsterdam",
+      "level": "intern",
+      "published": "2026-11-30",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-risk-culture-and-behavioural-risk-2/3121/47377049664",
+      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
+      "skills": [
+        "organizational psychology",
+        "quantitative data",
+        "qualitative data",
+        "English"
+      ],
+      "source": "ING",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {
+        "seniority": "intern",
+        "posting_language": "en",
+        "dutch_required": null,
+        "visa_or_relocation_support": null,
+        "work_mode": null,
+        "salary": null,
+        "skills": [
+          "organizational psychology",
+          "quantitative data",
+          "qualitative data",
+          "English"
+        ]
+      }
+    },
+    {
+      "id": "47377049344",
+      "bank": "ING",
+      "title": "Internship - Financial Crime Compliance Specialist - FCC WB NL Escalations",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-financial-crime-compliance-specialist-fcc-wb-nl-escalations/3121/47377049344",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
+    {
+      "id": "47377049280",
+      "bank": "ING",
+      "title": "Internship Loan Distribution Group - ING Capital Markets & Advisory",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-loan-distribution-group-ing-capital-markets-and-advisory/3121/47377049280",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
+    {
+      "id": "47377049216",
+      "bank": "ING",
+      "title": "Meewerkstage ING Sparen",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/meewerkstage-ing-sparen/3121/47377049216",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
     {
       "id": "47059726592",
       "bank": "ING",
@@ -838,8 +998,8 @@
   "sources": [
     {
       "bank": "ING",
-      "status": "not_found_in_public_feed",
-      "count": 0,
+      "status": "ok",
+      "count": 3,
       "source": "GigSignal public jobs API"
     },
     {
@@ -851,7 +1011,7 @@
     {
       "bank": "ING official careers page",
       "status": "ok",
-      "count": 49,
+      "count": 52,
       "source": "https://careers.ing.com/en/location/netherlands-jobs/2618/2750405/2/en/en/search-jobs",
       "detail": "Checked 4 listing page(s); pagination follows visible Next links, subject to employer page markup."
     },
