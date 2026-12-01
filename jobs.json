@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:32:44.922942+00:00",
+  "updatedAt": "2026-12-01T16:13:31.058108+00:00",
   "jobs": [
     {
       "id": "762ed13a452a",
@@ -41,6 +41,41 @@
       }
     },
     {
+      "id": "3002a25da6b6",
+      "bank": "ING",
+      "title": "Internship Risk Culture & Behavioural Risk-2",
+      "location": "Netherlands, Amsterdam",
+      "level": "intern",
+      "published": "2026-11-30",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-risk-culture-and-behavioural-risk-2/3121/47377049664",
+      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
+      "skills": [
+        "organizational psychology",
+        "quantitative data",
+        "qualitative data",
+        "English"
+      ],
+      "source": "ING",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {
+        "seniority": "intern",
+        "posting_language": "en",
+        "dutch_required": null,
+        "visa_or_relocation_support": null,
+        "work_mode": null,
+        "salary": null,
+        "skills": [
+          "organizational psychology",
+          "quantitative data",
+          "qualitative data",
+          "English"
+        ]
+      }
+    },
+    {
       "id": "63618db2a808",
       "bank": "ING",
       "title": "Internship Risk Culture & Behavioural Risk",
@@ -76,39 +111,72 @@
       }
     },
     {
-      "id": "3002a25da6b6",
+      "id": "47399447744",
       "bank": "ING",
-      "title": "Internship Risk Culture & Behavioural Risk-2",
-      "location": "Netherlands, Amsterdam",
-      "level": "intern",
-      "published": "2026-11-30",
+      "title": "IT Integrator MarTech foundation",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
       "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-risk-culture-and-behavioural-risk-2/3121/47377049664",
-      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
-      "skills": [
-        "organizational psychology",
-        "quantitative data",
-        "qualitative data",
-        "English"
-      ],
-      "source": "ING",
+      "url": "https://careers.ing.com/en/job/amsterdam/it-integrator-martech-foundation/3121/47399447744",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
       "employer": "ING",
       "verifiedOfficialLink": true,
       "gist": null,
-      "facts": {
-        "seniority": "intern",
-        "posting_language": "en",
-        "dutch_required": null,
-        "visa_or_relocation_support": null,
-        "work_mode": null,
-        "salary": null,
-        "skills": [
-          "organizational psychology",
-          "quantitative data",
-          "qualitative data",
-          "English"
-        ]
-      }
+      "facts": {}
+    },
+    {
+      "id": "47399447552",
+      "bank": "ING",
+      "title": "AI Transformation Lead Global Martech",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/ai-transformation-lead-global-martech/3121/47399447552",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
+    {
+      "id": "40824357440",
+      "bank": "ING",
+      "title": "Oracle EPM Lead Engineer – Planning & Forecasting",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/oracle-epm-lead-engineer-planning-and-forecasting/3121/40824357440",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
+    {
+      "id": "47399447104",
+      "bank": "ING",
+      "title": "IT Area Lead Global Martech Data & Foundation",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/it-area-lead-global-martech-data-and-foundation/3121/47399447104",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
     },
     {
       "id": "47377049344",
@@ -289,23 +357,6 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/creative-producer-intern/3121/47261425664",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "47261425536",
-      "bank": "ING",
-      "title": "Internship Talent, Learning, Leadership & DIB",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-talent-learning-leadership-and-dib/3121/47261425536",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -629,23 +680,6 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/bmg-head-of-commercial-product-management/3121/47085242432",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "47085242368",
-      "bank": "ING",
-      "title": "Customer Journey Expert Billing",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/customer-journey-expert-billing/3121/47085242368",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -1011,7 +1045,7 @@
     {
       "bank": "ING official careers page",
       "status": "ok",
-      "count": 52,
+      "count": 54,
       "source": "https://careers.ing.com/en/location/netherlands-jobs/2618/2750405/2/en/en/search-jobs",
       "detail": "Checked 4 listing page(s); pagination follows visible Next links, subject to employer page markup."
     },
