@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:32:55.521641+00:00",
+  "updatedAt": "2026-12-02T16:26:45.468277+00:00",
   "jobs": [
     {
       "id": "bb07cb7e0ee8",
@@ -78,14 +78,14 @@
       }
     },
     {
-      "id": "3002a25da6b6",
+      "id": "63618db2a808",
       "bank": "ING",
-      "title": "Internship Risk Culture & Behavioural Risk-2",
+      "title": "Internship Risk Culture & Behavioural Risk",
       "location": "Netherlands, Amsterdam",
       "level": "intern",
       "published": "2026-11-30",
       "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-risk-culture-and-behavioural-risk-2/3121/47377049664",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-risk-culture-and-behavioural-risk/3121/47377049536",
       "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
       "skills": [
         "organizational psychology",
@@ -113,14 +113,14 @@
       }
     },
     {
-      "id": "63618db2a808",
+      "id": "3002a25da6b6",
       "bank": "ING",
-      "title": "Internship Risk Culture & Behavioural Risk",
+      "title": "Internship Risk Culture & Behavioural Risk-2",
       "location": "Netherlands, Amsterdam",
       "level": "intern",
       "published": "2026-11-30",
       "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-risk-culture-and-behavioural-risk/3121/47377049536",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-risk-culture-and-behavioural-risk-2/3121/47377049664",
       "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
       "skills": [
         "organizational psychology",
@@ -185,6 +185,23 @@
           "PowerShell"
         ]
       }
+    },
+    {
+      "id": "43288822976",
+      "bank": "ING",
+      "title": "Model Validator IRRBB & ICLAAP",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/model-validator-irrbb-and-iclaap/3121/43288822976",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
     },
     {
       "id": "47405278080",
@@ -535,23 +552,6 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/venlo/private-banker/3121/45314692160",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "47226064128",
-      "bank": "ING",
-      "title": "Threat Engineer in Threat Management",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/threat-engineer-in-threat-management/3121/47226064128",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -986,23 +986,6 @@
       "facts": {}
     },
     {
-      "id": "43288822976",
-      "bank": "ING",
-      "title": "Model Validator IRRBB & ICLAAP",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/model-validator-irrbb-and-iclaap/3121/43288822976",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
       "id": "45341212992",
       "bank": "ING",
       "title": "Private Asset Manager",
@@ -1070,7 +1053,7 @@
     {
       "bank": "ING official careers page",
       "status": "ok",
-      "count": 51,
+      "count": 50,
       "source": "https://careers.ing.com/en/location/netherlands-jobs/2618/2750405/2/en/en/search-jobs",
       "detail": "Checked 4 listing page(s); pagination follows visible Next links, subject to employer page markup."
     },
