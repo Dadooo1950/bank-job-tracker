@@ -1,42 +1,79 @@
 {
-  "updatedAt": "2026-12-01T16:13:31.058108+00:00",
+  "updatedAt": "2026-12-02T08:32:55.521641+00:00",
   "jobs": [
     {
-      "id": "762ed13a452a",
+      "id": "bb07cb7e0ee8",
       "bank": "ING",
-      "title": "DevOps Engineer What's Next",
+      "title": "Internship on Climate risk sensitivity analysis for the Dutch Mortgages portfolio",
       "location": "Netherlands, Amsterdam",
-      "level": "Not specified",
-      "published": "2026-11-30",
+      "level": "intern",
+      "published": "2026-12-01",
       "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/devops-engineer-what-s-next/3121/47377049600",
-      "description": "Manages continuity of MicroFocus applications, develops and maintains COBOL/PL1 programs, and works with multidisciplinary teams in an Agile environment. Suits a DevOps engineer with 1+ year of experience in MicroFocus applications, COBOL, PL/1, and Agile organizations.",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-on-climate-risk-sensitivity-analysis-for-the-dutch-mortgages-portfolio/3121/47410220672",
+      "description": "Develops a framework to analyze climate risk drivers in a mortgage portfolio, using Monte Carlo simulations to quantify their impact on credit losses. Suits a student in Econometrics, Mathematics, or a related field with strong analytical and programming skills.",
       "skills": [
-        "COBOL",
-        "PL/1",
-        "MicroFocus",
-        "Agile",
-        "DevOps",
-        "PowerShell"
+        "analytical",
+        "quantitative",
+        "problem-solving",
+        "programming (SAS, Python)",
+        "communication",
+        "writing"
       ],
       "source": "ING",
       "employer": "ING",
       "verifiedOfficialLink": true,
-      "gist": "Manages continuity of MicroFocus applications, develops and maintains COBOL/PL1 programs, and works with multidisciplinary teams in an Agile environment. Suits a DevOps engineer with 1+ year of experience in MicroFocus applications, COBOL, PL/1, and Agile organizations.",
+      "gist": "Develops a framework to analyze climate risk drivers in a mortgage portfolio, using Monte Carlo simulations to quantify their impact on credit losses. Suits a student in Econometrics, Mathematics, or a related field with strong analytical and programming skills.",
       "facts": {
-        "seniority": null,
+        "seniority": "intern",
+        "posting_language": "en",
+        "dutch_required": null,
+        "visa_or_relocation_support": null,
+        "work_mode": null,
+        "salary": null,
+        "skills": [
+          "analytical",
+          "quantitative",
+          "problem-solving",
+          "programming (SAS, Python)",
+          "communication",
+          "writing"
+        ]
+      }
+    },
+    {
+      "id": "5b779c3a3f91",
+      "bank": "ING",
+      "title": "Internship Graph Modeling in Transaction Monitoring",
+      "location": "Netherlands, Amsterdam",
+      "level": "intern",
+      "published": "2026-12-01",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-graph-modeling-in-transaction-monitoring/3121/47410220800",
+      "description": "Develops a graph modelling prototype to support transaction monitoring, including researching graph-based approaches, designing experiments, and evaluating results. Suits a student in Computer Science, Data Science or a related field with Python programming skills and an interest in graph modelling.",
+      "skills": [
+        "Python",
+        "data analysis",
+        "machine learning",
+        "graph modelling",
+        "network analysis"
+      ],
+      "source": "ING",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": "Develops a graph modelling prototype to support transaction monitoring, including researching graph-based approaches, designing experiments, and evaluating results. Suits a student in Computer Science, Data Science or a related field with Python programming skills and an interest in graph modelling.",
+      "facts": {
+        "seniority": "intern",
         "posting_language": "en",
         "dutch_required": null,
         "visa_or_relocation_support": null,
         "work_mode": "hybrid",
-        "salary": null,
+        "salary": "€700 per week",
         "skills": [
-          "COBOL",
-          "PL/1",
-          "MicroFocus",
-          "Agile",
-          "DevOps",
-          "PowerShell"
+          "Python",
+          "data analysis",
+          "machine learning",
+          "graph modelling",
+          "network analysis"
         ]
       }
     },
@@ -111,14 +148,70 @@
       }
     },
     {
-      "id": "47399447744",
+      "id": "762ed13a452a",
       "bank": "ING",
-      "title": "IT Integrator MarTech foundation",
+      "title": "DevOps Engineer What's Next",
+      "location": "Netherlands, Amsterdam",
+      "level": "Not specified",
+      "published": "2026-11-30",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/devops-engineer-what-s-next/3121/47377049600",
+      "description": "Manages continuity of MicroFocus applications, develops and maintains COBOL/PL1 programs, and works with multidisciplinary teams in an Agile environment. Suits a DevOps engineer with 1+ year of experience in MicroFocus applications, COBOL, PL/1, and Agile organizations.",
+      "skills": [
+        "COBOL",
+        "PL/1",
+        "MicroFocus",
+        "Agile",
+        "DevOps",
+        "PowerShell"
+      ],
+      "source": "ING",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": "Manages continuity of MicroFocus applications, develops and maintains COBOL/PL1 programs, and works with multidisciplinary teams in an Agile environment. Suits a DevOps engineer with 1+ year of experience in MicroFocus applications, COBOL, PL/1, and Agile organizations.",
+      "facts": {
+        "seniority": null,
+        "posting_language": "en",
+        "dutch_required": null,
+        "visa_or_relocation_support": null,
+        "work_mode": "hybrid",
+        "salary": null,
+        "skills": [
+          "COBOL",
+          "PL/1",
+          "MicroFocus",
+          "Agile",
+          "DevOps",
+          "PowerShell"
+        ]
+      }
+    },
+    {
+      "id": "47405278080",
+      "bank": "ING",
+      "title": "Regulatory Portfolio Management Specialist",
       "location": "Netherlands",
       "level": "Not specified",
       "published": "",
       "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/it-integrator-martech-foundation/3121/47399447744",
+      "url": "https://careers.ing.com/en/job/amsterdam/regulatory-portfolio-management-specialist/3121/47405278080",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
+    {
+      "id": "47405277888",
+      "bank": "ING",
+      "title": "Fullstack engineer",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/fullstack-engineer/3121/47405277888",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -621,23 +714,6 @@
       "facts": {}
     },
     {
-      "id": "45697255488",
-      "bank": "ING",
-      "title": "Data Analyst – Central Data Office (Marketing Technology)",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/data-analyst-central-data-office-marketing-technology/3121/45697255488",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
       "id": "43256016000",
       "bank": "ING",
       "title": "Domain Architect – Finance & Risk, and Data Management",
@@ -706,40 +782,6 @@
       "facts": {}
     },
     {
-      "id": "47030313280",
-      "bank": "ING",
-      "title": "Internship Front End Engineering— InfraPort DMS",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-front-end-engineering-infraport-dms/3121/47030313280",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "45898390016",
-      "bank": "ING",
-      "title": "Global SEPA & SEPA Direct Debits Architect",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/global-sepa-and-sepa-direct-debits-architect/3121/45898390016",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
       "id": "47018978944",
       "bank": "ING",
       "title": "Meewerkstage Marketing ING Private Banking",
@@ -765,23 +807,6 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/cje-business-analyst-mortgages/3121/46990070336",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "46990070400",
-      "bank": "ING",
-      "title": "Internship Front End Engineering — InfraPort DMS",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-front-end-engineering-infraport-dms/3121/46990070400",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -1033,7 +1058,7 @@
     {
       "bank": "ING",
       "status": "ok",
-      "count": 3,
+      "count": 5,
       "source": "GigSignal public jobs API"
     },
     {
@@ -1045,7 +1070,7 @@
     {
       "bank": "ING official careers page",
       "status": "ok",
-      "count": 54,
+      "count": 51,
       "source": "https://careers.ing.com/en/location/netherlands-jobs/2618/2750405/2/en/en/search-jobs",
       "detail": "Checked 4 listing page(s); pagination follows visible Next links, subject to employer page markup."
     },
