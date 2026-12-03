@@ -1,45 +1,6 @@
 {
-  "updatedAt": "2026-12-02T16:26:45.468277+00:00",
+  "updatedAt": "2026-12-03T08:39:20.925713+00:00",
   "jobs": [
-    {
-      "id": "bb07cb7e0ee8",
-      "bank": "ING",
-      "title": "Internship on Climate risk sensitivity analysis for the Dutch Mortgages portfolio",
-      "location": "Netherlands, Amsterdam",
-      "level": "intern",
-      "published": "2026-12-01",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-on-climate-risk-sensitivity-analysis-for-the-dutch-mortgages-portfolio/3121/47410220672",
-      "description": "Develops a framework to analyze climate risk drivers in a mortgage portfolio, using Monte Carlo simulations to quantify their impact on credit losses. Suits a student in Econometrics, Mathematics, or a related field with strong analytical and programming skills.",
-      "skills": [
-        "analytical",
-        "quantitative",
-        "problem-solving",
-        "programming (SAS, Python)",
-        "communication",
-        "writing"
-      ],
-      "source": "ING",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": "Develops a framework to analyze climate risk drivers in a mortgage portfolio, using Monte Carlo simulations to quantify their impact on credit losses. Suits a student in Econometrics, Mathematics, or a related field with strong analytical and programming skills.",
-      "facts": {
-        "seniority": "intern",
-        "posting_language": "en",
-        "dutch_required": null,
-        "visa_or_relocation_support": null,
-        "work_mode": null,
-        "salary": null,
-        "skills": [
-          "analytical",
-          "quantitative",
-          "problem-solving",
-          "programming (SAS, Python)",
-          "communication",
-          "writing"
-        ]
-      }
-    },
     {
       "id": "5b779c3a3f91",
       "bank": "ING",
@@ -78,25 +39,27 @@
       }
     },
     {
-      "id": "63618db2a808",
+      "id": "bb07cb7e0ee8",
       "bank": "ING",
-      "title": "Internship Risk Culture & Behavioural Risk",
+      "title": "Internship on Climate risk sensitivity analysis for the Dutch Mortgages portfolio",
       "location": "Netherlands, Amsterdam",
       "level": "intern",
-      "published": "2026-11-30",
+      "published": "2026-12-01",
       "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-risk-culture-and-behavioural-risk/3121/47377049536",
-      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-on-climate-risk-sensitivity-analysis-for-the-dutch-mortgages-portfolio/3121/47410220672",
+      "description": "Develops a framework to analyze climate risk drivers in a mortgage portfolio, using Monte Carlo simulations to quantify their impact on credit losses. Suits a student in Econometrics, Mathematics, or a related field with strong analytical and programming skills.",
       "skills": [
-        "organizational psychology",
-        "quantitative data",
-        "qualitative data",
-        "English"
+        "analytical",
+        "quantitative",
+        "problem-solving",
+        "programming (SAS, Python)",
+        "communication",
+        "writing"
       ],
       "source": "ING",
       "employer": "ING",
       "verifiedOfficialLink": true,
-      "gist": null,
+      "gist": "Develops a framework to analyze climate risk drivers in a mortgage portfolio, using Monte Carlo simulations to quantify their impact on credit losses. Suits a student in Econometrics, Mathematics, or a related field with strong analytical and programming skills.",
       "facts": {
         "seniority": "intern",
         "posting_language": "en",
@@ -105,84 +68,12 @@
         "work_mode": null,
         "salary": null,
         "skills": [
-          "organizational psychology",
-          "quantitative data",
-          "qualitative data",
-          "English"
-        ]
-      }
-    },
-    {
-      "id": "3002a25da6b6",
-      "bank": "ING",
-      "title": "Internship Risk Culture & Behavioural Risk-2",
-      "location": "Netherlands, Amsterdam",
-      "level": "intern",
-      "published": "2026-11-30",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-risk-culture-and-behavioural-risk-2/3121/47377049664",
-      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
-      "skills": [
-        "organizational psychology",
-        "quantitative data",
-        "qualitative data",
-        "English"
-      ],
-      "source": "ING",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {
-        "seniority": "intern",
-        "posting_language": "en",
-        "dutch_required": null,
-        "visa_or_relocation_support": null,
-        "work_mode": null,
-        "salary": null,
-        "skills": [
-          "organizational psychology",
-          "quantitative data",
-          "qualitative data",
-          "English"
-        ]
-      }
-    },
-    {
-      "id": "762ed13a452a",
-      "bank": "ING",
-      "title": "DevOps Engineer What's Next",
-      "location": "Netherlands, Amsterdam",
-      "level": "Not specified",
-      "published": "2026-11-30",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/devops-engineer-what-s-next/3121/47377049600",
-      "description": "Manages continuity of MicroFocus applications, develops and maintains COBOL/PL1 programs, and works with multidisciplinary teams in an Agile environment. Suits a DevOps engineer with 1+ year of experience in MicroFocus applications, COBOL, PL/1, and Agile organizations.",
-      "skills": [
-        "COBOL",
-        "PL/1",
-        "MicroFocus",
-        "Agile",
-        "DevOps",
-        "PowerShell"
-      ],
-      "source": "ING",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": "Manages continuity of MicroFocus applications, develops and maintains COBOL/PL1 programs, and works with multidisciplinary teams in an Agile environment. Suits a DevOps engineer with 1+ year of experience in MicroFocus applications, COBOL, PL/1, and Agile organizations.",
-      "facts": {
-        "seniority": null,
-        "posting_language": "en",
-        "dutch_required": null,
-        "visa_or_relocation_support": null,
-        "work_mode": "hybrid",
-        "salary": null,
-        "skills": [
-          "COBOL",
-          "PL/1",
-          "MicroFocus",
-          "Agile",
-          "DevOps",
-          "PowerShell"
+          "analytical",
+          "quantitative",
+          "problem-solving",
+          "programming (SAS, Python)",
+          "communication",
+          "writing"
         ]
       }
     },
@@ -280,6 +171,23 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/it-area-lead-global-martech-data-and-foundation/3121/47399447104",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
+    {
+      "id": "47377049600",
+      "bank": "ING",
+      "title": "DevOps Engineer What's Next",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/devops-engineer-what-s-next/3121/47377049600",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -663,23 +571,6 @@
       "facts": {}
     },
     {
-      "id": "47196458688",
-      "bank": "ING",
-      "title": "Reward Expert",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/reward-expert/3121/47196458688",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
       "id": "47177771008",
       "bank": "ING",
       "title": "Internship Brand & Social Media: Creative",
@@ -1041,7 +932,7 @@
     {
       "bank": "ING",
       "status": "ok",
-      "count": 5,
+      "count": 2,
       "source": "GigSignal public jobs API"
     },
     {
