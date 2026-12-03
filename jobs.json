@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:39:20.925713+00:00",
+  "updatedAt": "2026-12-03T16:34:55.594808+00:00",
   "jobs": [
     {
       "id": "5b779c3a3f91",
@@ -76,6 +76,40 @@
           "writing"
         ]
       }
+    },
+    {
+      "id": "47456582336",
+      "bank": "ING",
+      "title": "Customer Journey Expert - Global Omnichannel Tribe – OneApp Core Experience Platform",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/customer-journey-expert-global-omnichannel-tribe-oneapp-core-experience-platform/3121/47456582336",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
+    {
+      "id": "47456580608",
+      "bank": "ING",
+      "title": "Head of AI & Growth Intelligence",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/head-of-ai-and-growth-intelligence/3121/47456580608",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
     },
     {
       "id": "43288822976",
@@ -944,7 +978,7 @@
     {
       "bank": "ING official careers page",
       "status": "ok",
-      "count": 50,
+      "count": 52,
       "source": "https://careers.ing.com/en/location/netherlands-jobs/2618/2750405/2/en/en/search-jobs",
       "detail": "Checked 4 listing page(s); pagination follows visible Next links, subject to employer page markup."
     },
