@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:31:59.139276+00:00",
+  "updatedAt": "2026-12-04T15:18:03.478927+00:00",
   "jobs": [
     {
       "id": "86ca236b61fb",
@@ -39,6 +39,23 @@
           "stakeholder management"
         ]
       }
+    },
+    {
+      "id": "47485032512",
+      "bank": "ING",
+      "title": "Senior PEGA Engineer - Lead System Architect",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/senior-pega-engineer-lead-system-architect/3121/47485032512",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
     },
     {
       "id": "47456582336",
@@ -83,23 +100,6 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/model-validator-irrbb-and-iclaap/3121/43288822976",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "47410220800",
-      "bank": "ING",
-      "title": "Internship Graph Modeling in Transaction Monitoring",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-graph-modeling-in-transaction-monitoring/3121/47410220800",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
