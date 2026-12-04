@@ -1,79 +1,42 @@
 {
-  "updatedAt": "2026-12-03T16:34:55.594808+00:00",
+  "updatedAt": "2026-12-04T07:31:59.139276+00:00",
   "jobs": [
     {
-      "id": "5b779c3a3f91",
+      "id": "86ca236b61fb",
       "bank": "ING",
-      "title": "Internship Graph Modeling in Transaction Monitoring",
+      "title": "Finance Network Expert",
       "location": "Netherlands, Amsterdam",
-      "level": "intern",
-      "published": "2026-12-01",
+      "level": "Not specified",
+      "published": "2026-12-03",
       "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-graph-modeling-in-transaction-monitoring/3121/47410220800",
-      "description": "Develops a graph modelling prototype to support transaction monitoring, including researching graph-based approaches, designing experiments, and evaluating results. Suits a student in Computer Science, Data Science or a related field with Python programming skills and an interest in graph modelling.",
+      "url": "https://careers.ing.com/en/job/amsterdam/finance-network-expert/3121/47462488832",
+      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
       "skills": [
-        "Python",
-        "data analysis",
-        "machine learning",
-        "graph modelling",
-        "network analysis"
+        "accounting",
+        "regulatory requirements",
+        "financial reporting",
+        "analytical thinking",
+        "risk assessment",
+        "stakeholder management"
       ],
       "source": "ING",
       "employer": "ING",
       "verifiedOfficialLink": true,
-      "gist": "Develops a graph modelling prototype to support transaction monitoring, including researching graph-based approaches, designing experiments, and evaluating results. Suits a student in Computer Science, Data Science or a related field with Python programming skills and an interest in graph modelling.",
+      "gist": null,
       "facts": {
-        "seniority": "intern",
-        "posting_language": "en",
-        "dutch_required": null,
-        "visa_or_relocation_support": null,
-        "work_mode": "hybrid",
-        "salary": "€700 per week",
-        "skills": [
-          "Python",
-          "data analysis",
-          "machine learning",
-          "graph modelling",
-          "network analysis"
-        ]
-      }
-    },
-    {
-      "id": "bb07cb7e0ee8",
-      "bank": "ING",
-      "title": "Internship on Climate risk sensitivity analysis for the Dutch Mortgages portfolio",
-      "location": "Netherlands, Amsterdam",
-      "level": "intern",
-      "published": "2026-12-01",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-on-climate-risk-sensitivity-analysis-for-the-dutch-mortgages-portfolio/3121/47410220672",
-      "description": "Develops a framework to analyze climate risk drivers in a mortgage portfolio, using Monte Carlo simulations to quantify their impact on credit losses. Suits a student in Econometrics, Mathematics, or a related field with strong analytical and programming skills.",
-      "skills": [
-        "analytical",
-        "quantitative",
-        "problem-solving",
-        "programming (SAS, Python)",
-        "communication",
-        "writing"
-      ],
-      "source": "ING",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": "Develops a framework to analyze climate risk drivers in a mortgage portfolio, using Monte Carlo simulations to quantify their impact on credit losses. Suits a student in Econometrics, Mathematics, or a related field with strong analytical and programming skills.",
-      "facts": {
-        "seniority": "intern",
+        "seniority": null,
         "posting_language": "en",
         "dutch_required": null,
         "visa_or_relocation_support": null,
         "work_mode": null,
         "salary": null,
         "skills": [
-          "analytical",
-          "quantitative",
-          "problem-solving",
-          "programming (SAS, Python)",
-          "communication",
-          "writing"
+          "accounting",
+          "regulatory requirements",
+          "financial reporting",
+          "analytical thinking",
+          "risk assessment",
+          "stakeholder management"
         ]
       }
     },
@@ -120,6 +83,23 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/model-validator-irrbb-and-iclaap/3121/43288822976",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
+    {
+      "id": "47410220800",
+      "bank": "ING",
+      "title": "Internship Graph Modeling in Transaction Monitoring",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-graph-modeling-in-transaction-monitoring/3121/47410220800",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -222,23 +202,6 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/devops-engineer-what-s-next/3121/47377049600",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "47377049344",
-      "bank": "ING",
-      "title": "Internship - Financial Crime Compliance Specialist - FCC WB NL Escalations",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-financial-crime-compliance-specialist-fcc-wb-nl-escalations/3121/47377049344",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -966,7 +929,7 @@
     {
       "bank": "ING",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "source": "GigSignal public jobs API"
     },
     {
