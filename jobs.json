@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-07T15:15:48.231148+00:00",
+  "updatedAt": "2026-12-08T07:29:34.037537+00:00",
   "jobs": [
+    {
+      "id": "71414e05d79d",
+      "bank": "ING",
+      "title": "Model Validator IRRBB & ICLAAP",
+      "location": "Netherlands, Amsterdam",
+      "level": "Not specified",
+      "published": "2026-08-21",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/model-validator-irrbb-and-iclaap/3121/43288822976",
+      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
+      "skills": [],
+      "source": "ING",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
+    {
+      "id": "47573857152",
+      "bank": "ING",
+      "title": "Private Banker",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/zwolle/private-banker/3121/47573857152",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
     {
       "id": "47568114688",
       "bank": "ING",
@@ -70,23 +104,6 @@
       "facts": {}
     },
     {
-      "id": "47490723392",
-      "bank": "ING",
-      "title": "Product Area Lead Continuous Integration",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/product-area-lead-continuous-integration/3121/47490723392",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
       "id": "47462488832",
       "bank": "ING",
       "title": "Finance Network Expert",
@@ -95,40 +112,6 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/finance-network-expert/3121/47462488832",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "47456580608",
-      "bank": "ING",
-      "title": "Head of AI & Growth Intelligence",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/head-of-ai-and-growth-intelligence/3121/47456580608",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "43288822976",
-      "bank": "ING",
-      "title": "Model Validator IRRBB & ICLAAP",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/model-validator-irrbb-and-iclaap/3121/43288822976",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -821,8 +804,8 @@
   "sources": [
     {
       "bank": "ING",
-      "status": "not_found_in_public_feed",
-      "count": 0,
+      "status": "ok",
+      "count": 1,
       "source": "GigSignal public jobs API"
     },
     {
@@ -834,7 +817,7 @@
     {
       "bank": "ING official careers page",
       "status": "ok",
-      "count": 48,
+      "count": 46,
       "source": "https://careers.ing.com/en/location/netherlands-jobs/2618/2750405/2/en/en/search-jobs",
       "detail": "Checked 4 listing page(s); pagination follows visible Next links, subject to employer page markup."
     },
