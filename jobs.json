@@ -1,6 +1,84 @@
 {
-  "updatedAt": "2026-12-08T15:15:06.842616+00:00",
+  "updatedAt": "2026-12-09T07:56:33.822374+00:00",
   "jobs": [
+    {
+      "id": "e9b8d58fab5c",
+      "bank": "ING",
+      "title": "Security Engineering and Threat Emulation Expert Lead",
+      "location": "Netherlands, Amsterdam",
+      "level": "Not specified",
+      "published": "2026-12-08",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/security-engineering-and-threat-emulation-expert-lead/3121/47596284288",
+      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
+      "skills": [
+        "offensive security",
+        "threat emulation",
+        "red/purple teaming",
+        "detection engineering",
+        "continuous security validation",
+        "software development"
+      ],
+      "source": "ING",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {
+        "seniority": null,
+        "posting_language": "en",
+        "dutch_required": null,
+        "visa_or_relocation_support": null,
+        "work_mode": null,
+        "salary": null,
+        "skills": [
+          "offensive security",
+          "threat emulation",
+          "red/purple teaming",
+          "detection engineering",
+          "continuous security validation",
+          "software development"
+        ]
+      }
+    },
+    {
+      "id": "0add83825499",
+      "bank": "ING",
+      "title": "Senior Business Control Specialist  – Identity and Access Management",
+      "location": "Netherlands, Amsterdam",
+      "level": "senior",
+      "published": "2026-12-08",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/senior-business-control-specialist-identity-and-access-management/3121/47596284160",
+      "description": "Oversees Identity and Access Management (IAM) controls, risks, and remediation within Engineering & Reliability. Suits a Business Control specialist with five or more years of experience in IAM, IT security, or risk management and a technical understanding of identity governance and access management.",
+      "skills": [
+        "Identity and Access Management (IAM)",
+        "IT security",
+        "Risk management",
+        "Internal controls",
+        "Technology assurance",
+        "Information security"
+      ],
+      "source": "ING",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": "Oversees Identity and Access Management (IAM) controls, risks, and remediation within Engineering & Reliability. Suits a Business Control specialist with five or more years of experience in IAM, IT security, or risk management and a technical understanding of identity governance and access management.",
+      "facts": {
+        "seniority": "senior",
+        "posting_language": "en",
+        "dutch_required": null,
+        "visa_or_relocation_support": null,
+        "work_mode": null,
+        "salary": null,
+        "skills": [
+          "Identity and Access Management (IAM)",
+          "IT security",
+          "Risk management",
+          "Internal controls",
+          "Technology assurance",
+          "Information security"
+        ]
+      }
+    },
     {
       "id": "71414e05d79d",
       "bank": "ING",
@@ -19,14 +97,14 @@
       "facts": {}
     },
     {
-      "id": "47596284288",
+      "id": "45341212992",
       "bank": "ING",
-      "title": "Security Engineering and Threat Emulation Expert Lead",
+      "title": "Private Asset Manager",
       "location": "Netherlands",
       "level": "Not specified",
       "published": "",
       "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/security-engineering-and-threat-emulation-expert-lead/3121/47596284288",
+      "url": "https://careers.ing.com/en/job/zwolle/private-asset-manager/3121/45341212992",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -36,48 +114,14 @@
       "facts": {}
     },
     {
-      "id": "47596284160",
+      "id": "47602275200",
       "bank": "ING",
-      "title": "Senior Business Control Specialist – Identity and Access Management",
+      "title": "Internship - ING Financial Markets",
       "location": "Netherlands",
       "level": "Not specified",
       "published": "",
       "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/senior-business-control-specialist-identity-and-access-management/3121/47596284160",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "47596283648",
-      "bank": "ING",
-      "title": "Internship Corporate Finance Mid-Market",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-corporate-finance-mid-market/3121/47596283648",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "46240514432",
-      "bank": "ING",
-      "title": "Performance marketing specialist ING Private Banking & Wealth Management",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/performance-marketing-specialist-ing-private-banking-and-wealth-management/3121/46240514432",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-ing-financial-markets/3121/47602275200",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -95,6 +139,23 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/zwolle/private-banker/3121/47573857152",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
+    {
+      "id": "47596283648",
+      "bank": "ING",
+      "title": "Internship Corporate Finance Mid-Market",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-corporate-finance-mid-market/3121/47596283648",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -856,7 +917,7 @@
     {
       "bank": "ING",
       "status": "ok",
-      "count": 1,
+      "count": 3,
       "source": "GigSignal public jobs API"
     },
     {
@@ -868,7 +929,7 @@
     {
       "bank": "ING official careers page",
       "status": "ok",
-      "count": 49,
+      "count": 48,
       "source": "https://careers.ing.com/en/location/netherlands-jobs/2618/2750405/2/en/en/search-jobs",
       "detail": "Checked 4 listing page(s); pagination follows visible Next links, subject to employer page markup."
     },
