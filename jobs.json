@@ -1,45 +1,6 @@
 {
-  "updatedAt": "2026-12-09T07:56:33.822374+00:00",
+  "updatedAt": "2026-12-09T15:49:41.005558+00:00",
   "jobs": [
-    {
-      "id": "e9b8d58fab5c",
-      "bank": "ING",
-      "title": "Security Engineering and Threat Emulation Expert Lead",
-      "location": "Netherlands, Amsterdam",
-      "level": "Not specified",
-      "published": "2026-12-08",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/security-engineering-and-threat-emulation-expert-lead/3121/47596284288",
-      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
-      "skills": [
-        "offensive security",
-        "threat emulation",
-        "red/purple teaming",
-        "detection engineering",
-        "continuous security validation",
-        "software development"
-      ],
-      "source": "ING",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {
-        "seniority": null,
-        "posting_language": "en",
-        "dutch_required": null,
-        "visa_or_relocation_support": null,
-        "work_mode": null,
-        "salary": null,
-        "skills": [
-          "offensive security",
-          "threat emulation",
-          "red/purple teaming",
-          "detection engineering",
-          "continuous security validation",
-          "software development"
-        ]
-      }
-    },
     {
       "id": "0add83825499",
       "bank": "ING",
@@ -80,6 +41,45 @@
       }
     },
     {
+      "id": "e9b8d58fab5c",
+      "bank": "ING",
+      "title": "Security Engineering and Threat Emulation Expert Lead",
+      "location": "Netherlands, Amsterdam",
+      "level": "Not specified",
+      "published": "2026-12-08",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/security-engineering-and-threat-emulation-expert-lead/3121/47596284288",
+      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
+      "skills": [
+        "offensive security",
+        "threat emulation",
+        "red/purple teaming",
+        "detection engineering",
+        "continuous security validation",
+        "software development"
+      ],
+      "source": "ING",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {
+        "seniority": null,
+        "posting_language": "en",
+        "dutch_required": null,
+        "visa_or_relocation_support": null,
+        "work_mode": null,
+        "salary": null,
+        "skills": [
+          "offensive security",
+          "threat emulation",
+          "red/purple teaming",
+          "detection engineering",
+          "continuous security validation",
+          "software development"
+        ]
+      }
+    },
+    {
       "id": "71414e05d79d",
       "bank": "ING",
       "title": "Model Validator IRRBB & ICLAAP",
@@ -91,40 +91,6 @@
       "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
       "skills": [],
       "source": "ING",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "45341212992",
-      "bank": "ING",
-      "title": "Private Asset Manager",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/zwolle/private-asset-manager/3121/45341212992",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "47602275200",
-      "bank": "ING",
-      "title": "Internship - ING Financial Markets",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-ing-financial-markets/3121/47602275200",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
       "employer": "ING",
       "verifiedOfficialLink": true,
       "gist": null,
@@ -309,23 +275,6 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/meewerkstage-ing-sparen/3121/47377049216",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "47371322240",
-      "bank": "ING",
-      "title": "Strategy and Business Change Consultant",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/strategy-and-business-change-consultant/3121/47371322240",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -929,7 +878,7 @@
     {
       "bank": "ING official careers page",
       "status": "ok",
-      "count": 48,
+      "count": 45,
       "source": "https://careers.ing.com/en/location/netherlands-jobs/2618/2750405/2/en/en/search-jobs",
       "detail": "Checked 4 listing page(s); pagination follows visible Next links, subject to employer page markup."
     },
