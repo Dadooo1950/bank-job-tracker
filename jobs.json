@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-10T08:03:16.383191+00:00",
+  "updatedAt": "2026-12-10T15:55:44.300146+00:00",
   "jobs": [
+    {
+      "id": "b250991b6ddc",
+      "bank": "ING",
+      "title": "IT Area Lead Global Martech Data & Foundation",
+      "location": "Netherlands, Amsterdam",
+      "level": "Not specified",
+      "published": "2026-12-09",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/it-area-lead-global-martech-data-and-foundation/3121/47399447104",
+      "description": "Leads technology transformation for a global customer data, analytics, and marketing platform. Suits a technology leader with 15+ years of experience in software engineering and 5+ years in leadership, expertise in customer data platforms, digital analytics, and AI-driven innovation.",
+      "skills": [
+        "5+ years of leadership experience",
+        "Customer Data Platforms",
+        "digital analytics solutions",
+        "AI-driven innovation"
+      ],
+      "source": "ING",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": "Leads technology transformation for a global customer data, analytics, and marketing platform. Suits a technology leader with 15+ years of experience in software engineering and 5+ years in leadership, expertise in customer data platforms, digital analytics, and AI-driven innovation.",
+      "facts": {
+        "seniority": null,
+        "posting_language": "en",
+        "dutch_required": null,
+        "visa_or_relocation_support": null,
+        "work_mode": null,
+        "salary": null,
+        "skills": [
+          "5+ years of leadership experience",
+          "Customer Data Platforms",
+          "digital analytics solutions",
+          "AI-driven innovation"
+        ]
+      }
+    },
     {
       "id": "f81a4a9be18a",
       "bank": "ING",
@@ -37,41 +72,6 @@
           "Data analysis",
           "Communication",
           "Analytical skills"
-        ]
-      }
-    },
-    {
-      "id": "b250991b6ddc",
-      "bank": "ING",
-      "title": "IT Area Lead Global Martech Data & Foundation",
-      "location": "Netherlands, Amsterdam",
-      "level": "Not specified",
-      "published": "2026-12-09",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/it-area-lead-global-martech-data-and-foundation/3121/47399447104",
-      "description": "Leads technology transformation for a global customer data, analytics, and marketing platform. Suits a technology leader with 15+ years of experience in software engineering and 5+ years in leadership, expertise in customer data platforms, digital analytics, and AI-driven innovation.",
-      "skills": [
-        "5+ years of leadership experience",
-        "Customer Data Platforms",
-        "digital analytics solutions",
-        "AI-driven innovation"
-      ],
-      "source": "ING",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": "Leads technology transformation for a global customer data, analytics, and marketing platform. Suits a technology leader with 15+ years of experience in software engineering and 5+ years in leadership, expertise in customer data platforms, digital analytics, and AI-driven innovation.",
-      "facts": {
-        "seniority": null,
-        "posting_language": "en",
-        "dutch_required": null,
-        "visa_or_relocation_support": null,
-        "work_mode": null,
-        "salary": null,
-        "skills": [
-          "5+ years of leadership experience",
-          "Customer Data Platforms",
-          "digital analytics solutions",
-          "AI-driven innovation"
         ]
       }
     },
