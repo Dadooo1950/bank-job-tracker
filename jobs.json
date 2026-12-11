@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-11T07:57:10.659050+00:00",
+  "updatedAt": "2026-12-11T15:44:40.841131+00:00",
   "jobs": [
+    {
+      "id": "989fb632af1e",
+      "bank": "ING",
+      "title": "Change Expert",
+      "location": "Netherlands, Amsterdam",
+      "level": "Not specified",
+      "published": "2026-12-10",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/change-expert/3121/47658755328",
+      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
+      "skills": [],
+      "source": "ING",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
     {
       "id": "03f979cc1b51",
       "bank": "ING",
@@ -39,23 +56,6 @@
           "Agile frameworks"
         ]
       }
-    },
-    {
-      "id": "989fb632af1e",
-      "bank": "ING",
-      "title": "Change Expert",
-      "location": "Netherlands, Amsterdam",
-      "level": "Not specified",
-      "published": "2026-12-10",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/change-expert/3121/47658755328",
-      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
-      "skills": [],
-      "source": "ING",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
     },
     {
       "id": "b250991b6ddc",
@@ -130,6 +130,40 @@
           "Analytical skills"
         ]
       }
+    },
+    {
+      "id": "47490722944",
+      "bank": "ING",
+      "title": "Internship - Innovation - AI & Automation",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-innovation-ai-and-automation/3121/47490722944",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
+    {
+      "id": "47681517696",
+      "bank": "ING",
+      "title": "Internship - Innovation - Process Optimisation",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-innovation-process-optimisation/3121/47681517696",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
     },
     {
       "id": "47630167232",
@@ -251,23 +285,6 @@
       "facts": {}
     },
     {
-      "id": "47456582336",
-      "bank": "ING",
-      "title": "Customer Journey Expert – Mobile Banking platform",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/customer-journey-expert-mobile-banking-platform/3121/47456582336",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
       "id": "47405278080",
       "bank": "ING",
       "title": "Regulatory Portfolio Management Specialist",
@@ -378,23 +395,6 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/creative-videographer-internship/3121/47261425280",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "47261425216",
-      "bank": "ING",
-      "title": "Creative Design Intern-1",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/creative-design-intern-1/3121/47261425216",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -881,7 +881,7 @@
       "status": "ok",
       "count": 43,
       "source": "https://careers.ing.com/en/location/netherlands-jobs/2618/2750405/2/en/en/search-jobs",
-      "detail": "Checked 4 listing page(s); pagination follows visible Next links, subject to employer page markup."
+      "detail": "Checked 3 listing page(s); pagination follows visible Next links, subject to employer page markup."
     },
     {
       "bank": "Rabobank official careers page",
