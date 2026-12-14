@@ -1,135 +1,39 @@
 {
-  "updatedAt": "2026-12-11T15:44:40.841131+00:00",
+  "updatedAt": "2026-12-14T08:29:51.090450+00:00",
   "jobs": [
     {
-      "id": "989fb632af1e",
+      "id": "47687431808",
       "bank": "ING",
-      "title": "Change Expert",
-      "location": "Netherlands, Amsterdam",
+      "title": "Internship CoE Pricing Mortgages NL",
+      "location": "Netherlands",
       "level": "Not specified",
-      "published": "2026-12-10",
+      "published": "",
       "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/change-expert/3121/47658755328",
-      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-coe-pricing-mortgages-nl/3121/47687431808",
+      "description": "",
       "skills": [],
-      "source": "ING",
+      "source": "ING official careers listing",
       "employer": "ING",
       "verifiedOfficialLink": true,
       "gist": null,
       "facts": {}
     },
     {
-      "id": "03f979cc1b51",
+      "id": "44774404288",
       "bank": "ING",
-      "title": "Change Portfolio Consultant",
-      "location": "Netherlands, Amsterdam",
+      "title": "Automation Engineer – NSX",
+      "location": "Netherlands",
       "level": "Not specified",
-      "published": "2026-12-10",
+      "published": "",
       "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/change-portfolio-consultant/3121/47658755456",
-      "description": "Manages change and transformation portfolio reporting, controls, and data quality. Suits a consultant with five or more years of experience in change, transformation, or portfolio management, preferably in a large financial institution.",
-      "skills": [
-        "portfolio management",
-        "change management",
-        "data quality",
-        "executive communication",
-        "AI",
-        "Agile frameworks"
-      ],
-      "source": "ING",
+      "url": "https://careers.ing.com/en/job/amsterdam/automation-engineer-nsx/3121/44774404288",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
       "employer": "ING",
       "verifiedOfficialLink": true,
-      "gist": "Manages change and transformation portfolio reporting, controls, and data quality. Suits a consultant with five or more years of experience in change, transformation, or portfolio management, preferably in a large financial institution.",
-      "facts": {
-        "seniority": null,
-        "posting_language": "en",
-        "dutch_required": null,
-        "visa_or_relocation_support": null,
-        "work_mode": null,
-        "salary": null,
-        "skills": [
-          "portfolio management",
-          "change management",
-          "data quality",
-          "executive communication",
-          "AI",
-          "Agile frameworks"
-        ]
-      }
-    },
-    {
-      "id": "b250991b6ddc",
-      "bank": "ING",
-      "title": "IT Area Lead Global Martech Data & Foundation",
-      "location": "Netherlands, Amsterdam",
-      "level": "Not specified",
-      "published": "2026-12-09",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/it-area-lead-global-martech-data-and-foundation/3121/47399447104",
-      "description": "Leads technology transformation for a global customer data, analytics, and marketing platform. Suits a technology leader with 15+ years of experience in software engineering and 5+ years in leadership, expertise in customer data platforms, digital analytics, and AI-driven innovation.",
-      "skills": [
-        "5+ years of leadership experience",
-        "Customer Data Platforms",
-        "digital analytics solutions",
-        "AI-driven innovation"
-      ],
-      "source": "ING",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": "Leads technology transformation for a global customer data, analytics, and marketing platform. Suits a technology leader with 15+ years of experience in software engineering and 5+ years in leadership, expertise in customer data platforms, digital analytics, and AI-driven innovation.",
-      "facts": {
-        "seniority": null,
-        "posting_language": "en",
-        "dutch_required": null,
-        "visa_or_relocation_support": null,
-        "work_mode": null,
-        "salary": null,
-        "skills": [
-          "5+ years of leadership experience",
-          "Customer Data Platforms",
-          "digital analytics solutions",
-          "AI-driven innovation"
-        ]
-      }
-    },
-    {
-      "id": "f81a4a9be18a",
-      "bank": "ING",
-      "title": "Customer Journey Expert – Business Insurance",
-      "location": "Netherlands, Amsterdam",
-      "level": "Not specified",
-      "published": "2026-12-09",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/customer-journey-expert-business-insurance/3121/43927724800",
-      "description": "Improves customer journeys for business insurance, combining insights, stakeholder management, and data-driven decision-making. Suits a customer journey expert with experience in product management or similar customer-focused roles.",
-      "skills": [
-        "Customer journey optimization",
-        "Product management",
-        "Stakeholder management",
-        "Data analysis",
-        "Communication",
-        "Analytical skills"
-      ],
-      "source": "ING",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": "Improves customer journeys for business insurance, combining insights, stakeholder management, and data-driven decision-making. Suits a customer journey expert with experience in product management or similar customer-focused roles.",
-      "facts": {
-        "seniority": null,
-        "posting_language": "nl",
-        "dutch_required": true,
-        "visa_or_relocation_support": null,
-        "work_mode": "hybrid",
-        "salary": null,
-        "skills": [
-          "Customer journey optimization",
-          "Product management",
-          "Stakeholder management",
-          "Data analysis",
-          "Communication",
-          "Analytical skills"
-        ]
-      }
+      "gist": null,
+      "facts": {}
     },
     {
       "id": "47490722944",
@@ -157,6 +61,40 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/internship-innovation-process-optimisation/3121/47681517696",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
+    {
+      "id": "47658755456",
+      "bank": "ING",
+      "title": "Change Portfolio Consultant",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/change-portfolio-consultant/3121/47658755456",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
+    {
+      "id": "43927724800",
+      "bank": "ING",
+      "title": "Customer Journey Expert – Business Insurance",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/customer-journey-expert-business-insurance/3121/43927724800",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -866,8 +804,8 @@
   "sources": [
     {
       "bank": "ING",
-      "status": "ok",
-      "count": 4,
+      "status": "not_found_in_public_feed",
+      "count": 0,
       "source": "GigSignal public jobs API"
     },
     {
@@ -879,9 +817,9 @@
     {
       "bank": "ING official careers page",
       "status": "ok",
-      "count": 43,
+      "count": 47,
       "source": "https://careers.ing.com/en/location/netherlands-jobs/2618/2750405/2/en/en/search-jobs",
-      "detail": "Checked 3 listing page(s); pagination follows visible Next links, subject to employer page markup."
+      "detail": "Checked 4 listing page(s); pagination follows visible Next links, subject to employer page markup."
     },
     {
       "bank": "Rabobank official careers page",
