@@ -1,15 +1,54 @@
 {
-  "updatedAt": "2026-12-14T08:29:51.090450+00:00",
+  "updatedAt": "2026-12-15T11:24:50.064233+00:00",
   "jobs": [
     {
-      "id": "47687431808",
+      "id": "18c9a93b05ff",
       "bank": "ING",
-      "title": "Internship CoE Pricing Mortgages NL",
+      "title": "Internship – WB Global Client Implementation Management",
+      "location": "Netherlands, Amsterdam",
+      "level": "intern",
+      "published": "2026-12-15",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-wb-global-client-implementation-management/3121/47490723712",
+      "description": "Supports implementation managers with project coordination and daily tasks. Suits a university student in project management, communications, business, finance, or a related field, with strong organizational skills and a proactive approach.",
+      "skills": [
+        "project management",
+        "communications",
+        "AI",
+        "business",
+        "finance",
+        "banking operations"
+      ],
+      "source": "ING",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": "Supports implementation managers with project coordination and daily tasks. Suits a university student in project management, communications, business, finance, or a related field, with strong organizational skills and a proactive approach.",
+      "facts": {
+        "seniority": "intern",
+        "posting_language": "en",
+        "dutch_required": null,
+        "visa_or_relocation_support": null,
+        "work_mode": "hybrid",
+        "salary": null,
+        "skills": [
+          "project management",
+          "communications",
+          "AI",
+          "business",
+          "finance",
+          "banking operations"
+        ]
+      }
+    },
+    {
+      "id": "47764892032",
+      "bank": "ING",
+      "title": "Internship - Global Capital Markets",
       "location": "Netherlands",
       "level": "Not specified",
       "published": "",
       "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-coe-pricing-mortgages-nl/3121/47687431808",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-global-capital-markets/3121/47764892032",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -19,14 +58,14 @@
       "facts": {}
     },
     {
-      "id": "44774404288",
+      "id": "47687431808",
       "bank": "ING",
-      "title": "Automation Engineer – NSX",
+      "title": "Internship CoE Pricing Mortgages NL",
       "location": "Netherlands",
       "level": "Not specified",
       "published": "",
       "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/automation-engineer-nsx/3121/44774404288",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-coe-pricing-mortgages-nl/3121/47687431808",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -78,23 +117,6 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/change-portfolio-consultant/3121/47658755456",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "43927724800",
-      "bank": "ING",
-      "title": "Customer Journey Expert – Business Insurance",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/customer-journey-expert-business-insurance/3121/43927724800",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -223,23 +245,6 @@
       "facts": {}
     },
     {
-      "id": "47405278080",
-      "bank": "ING",
-      "title": "Regulatory Portfolio Management Specialist",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/regulatory-portfolio-management-specialist/3121/47405278080",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
       "id": "40824357440",
       "bank": "ING",
       "title": "Oracle EPM Lead Engineer – Planning & Forecasting",
@@ -342,23 +347,6 @@
       "facts": {}
     },
     {
-      "id": "47236555904",
-      "bank": "ING",
-      "title": "Product Manager – Physical Workplace & Physical Security Services",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/product-manager-physical-workplace-and-physical-security-services/3121/47236555904",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
       "id": "47232224192",
       "bank": "ING",
       "title": "PSS Payments Security Architect",
@@ -452,23 +440,6 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/senior-expert-regulatory-policies/3121/47196459008",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "47196458752",
-      "bank": "ING",
-      "title": "Meewerkstage ING Punten",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/meewerkstage-ing-punten/3121/47196458752",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -614,23 +585,6 @@
       "facts": {}
     },
     {
-      "id": "43658695552",
-      "bank": "ING",
-      "title": "Commercial Product Manager Digital Assets",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/commercial-product-manager-digital-assets/3121/43658695552",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
       "id": "41775489280",
       "bank": "ING",
       "title": "Senior Client Tax Expert | US Withholding, FATCA, CRS & CESOP",
@@ -673,23 +627,6 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/customer-journey-expert-business-analyst-pss-cash-and-intraday-liquidity-management/3121/46757977664",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "37514524992",
-      "bank": "ING",
-      "title": "Senior Credit Risk Expert - Quality Assurance Function",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/senior-credit-risk-expert-quality-assurance-function/3121/37514524992",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -804,8 +741,8 @@
   "sources": [
     {
       "bank": "ING",
-      "status": "not_found_in_public_feed",
-      "count": 0,
+      "status": "ok",
+      "count": 1,
       "source": "GigSignal public jobs API"
     },
     {
@@ -817,9 +754,9 @@
     {
       "bank": "ING official careers page",
       "status": "ok",
-      "count": 47,
+      "count": 41,
       "source": "https://careers.ing.com/en/location/netherlands-jobs/2618/2750405/2/en/en/search-jobs",
-      "detail": "Checked 4 listing page(s); pagination follows visible Next links, subject to employer page markup."
+      "detail": "Checked 3 listing page(s); pagination follows visible Next links, subject to employer page markup."
     },
     {
       "bank": "Rabobank official careers page",
