@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-24T13:46:23.951360+00:00",
+  "updatedAt": "2026-12-24T19:58:08.707720+00:00",
   "jobs": [
+    {
+      "id": "b4f8838f98ff",
+      "bank": "ING",
+      "title": "Structuring & Advisory - Corporate Finance - WB IV",
+      "location": "Netherlands, Amsterdam",
+      "level": "Not specified",
+      "published": "2026-12-24",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/structuring-and-advisory-corporate-finance-wb-iv/3121/47873531008",
+      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
+      "skills": [],
+      "source": "ING",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
     {
       "id": "39ca055a9a63",
       "bank": "ING",
@@ -187,6 +204,23 @@
           "communication"
         ]
       }
+    },
+    {
+      "id": "48050033408",
+      "bank": "ING",
+      "title": "Client Tax Expert | US Withholding, FATCA, CRS & CESOP",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/client-tax-expert-us-withholding-fatca-crs-and-cesop/3121/48050033408",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
     },
     {
       "id": "48026135744",
@@ -418,23 +452,6 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/product-owner-operational-excellence-collections/3121/47852039616",
-      "description": "",
-      "skills": [],
-      "source": "ING official careers listing",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
-      "id": "47819169728",
-      "bank": "ING",
-      "title": "IT Area Lead - Core FRIDA",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/it-area-lead-core-frida/3121/47819169728",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -767,23 +784,6 @@
       "facts": {}
     },
     {
-      "id": "JR_00149546",
-      "bank": "Rabobank",
-      "title": "Medewerker Dagelijkse Bankzaken - Hoofddorp",
-      "location": "Netherlands",
-      "level": "Not specified",
-      "published": "",
-      "deadline": "",
-      "url": "https://rabobank.jobs/en/job/medewerker-dagelijkse-bankzaken-hoofddorp/JR_00149546/",
-      "description": "",
-      "skills": [],
-      "source": "Rabobank official careers listing",
-      "employer": "Rabobank",
-      "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
-    },
-    {
       "id": "JR_00148491",
       "bank": "Rabobank",
       "title": "Medewerker Dagelijkse Bankzaken - Drachten",
@@ -1054,13 +1054,30 @@
       "verifiedOfficialLink": true,
       "gist": null,
       "facts": {}
+    },
+    {
+      "id": "JR_00145536",
+      "bank": "Rabobank",
+      "title": "Medewerker Dagelijkse Bankzaken - Veghel",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://rabobank.jobs/en/job/medewerker-dagelijkse-bankzaken-veghel/JR_00145536/",
+      "description": "",
+      "skills": [],
+      "source": "Rabobank official careers listing",
+      "employer": "Rabobank",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
     }
   ],
   "sources": [
     {
       "bank": "ING",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "source": "GigSignal public jobs API"
     },
     {
