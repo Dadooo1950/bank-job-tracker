@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:40:26.990238+00:00",
+  "updatedAt": "2026-12-25T19:48:54.789329+00:00",
   "jobs": [
     {
       "id": "118d3338f3b3",
@@ -117,43 +117,6 @@
       }
     },
     {
-      "id": "b4ad90328051",
-      "bank": "ING",
-      "title": "Intern ITP Trainee Manager Team NL",
-      "location": "Netherlands, Amsterdam",
-      "level": "intern",
-      "published": "2026-12-22",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/intern-itp-trainee-manager-team-nl/3121/47997022720",
-      "description": "Supports selecting and coordinating trainees, organizing events, and administrative tasks. Suits a student in a Dutch HBO or university program with strong planning, communication, and organizational skills.",
-      "skills": [
-        "planning and organising",
-        "communication",
-        "initiative",
-        "attention to detail",
-        "talent development"
-      ],
-      "source": "ING",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": "Supports selecting and coordinating trainees, organizing events, and administrative tasks. Suits a student in a Dutch HBO or university program with strong planning, communication, and organizational skills.",
-      "facts": {
-        "seniority": "intern",
-        "posting_language": "en",
-        "dutch_required": true,
-        "visa_or_relocation_support": null,
-        "work_mode": "hybrid",
-        "salary": "€700 per month",
-        "skills": [
-          "planning and organising",
-          "communication",
-          "initiative",
-          "attention to detail",
-          "talent development"
-        ]
-      }
-    },
-    {
       "id": "1bd7ca1fe8fa",
       "bank": "ING",
       "title": "Product Owner for Savings",
@@ -233,6 +196,23 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/sourcing-and-category-manager-professional-services/3121/48026135616",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
+    {
+      "id": "47997022720",
+      "bank": "ING",
+      "title": "Intern ITP Trainee Manager Team NL",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/intern-itp-trainee-manager-team-nl/3121/47997022720",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -1079,7 +1059,7 @@
     {
       "bank": "ING",
       "status": "ok",
-      "count": 5,
+      "count": 4,
       "source": "GigSignal public jobs API"
     },
     {
@@ -1091,7 +1071,7 @@
     {
       "bank": "ING official careers page",
       "status": "ok",
-      "count": 32,
+      "count": 33,
       "source": "https://careers.ing.com/en/location/netherlands-jobs/2618/2750405/2/en/en/search-jobs",
       "detail": "Checked 3 listing page(s); pagination follows visible Next links, subject to employer page markup."
     },
