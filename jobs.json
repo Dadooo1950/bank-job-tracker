@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-24T19:58:08.707720+00:00",
+  "updatedAt": "2026-12-25T13:40:26.990238+00:00",
   "jobs": [
+    {
+      "id": "118d3338f3b3",
+      "bank": "ING",
+      "title": "Global Software Asset Manager",
+      "location": "Netherlands, Amsterdam",
+      "level": "Not specified",
+      "published": "2026-12-25",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/global-software-asset-manager/3121/48064149696",
+      "description": "Manages software assets, drives license compliance and cost optimization, and leads a team. Suits a software asset manager with 5+ years of experience, strong licensing knowledge, and analytical skills.",
+      "skills": [
+        "software asset management",
+        "software licensing",
+        "analytical skills",
+        "leadership",
+        "AI",
+        "SaaS"
+      ],
+      "source": "ING",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": "Manages software assets, drives license compliance and cost optimization, and leads a team. Suits a software asset manager with 5+ years of experience, strong licensing knowledge, and analytical skills.",
+      "facts": {
+        "seniority": null,
+        "posting_language": "en",
+        "dutch_required": null,
+        "visa_or_relocation_support": null,
+        "work_mode": null,
+        "salary": null,
+        "skills": [
+          "software asset management",
+          "software licensing",
+          "analytical skills",
+          "leadership",
+          "AI",
+          "SaaS"
+        ]
+      }
+    },
     {
       "id": "b4f8838f98ff",
       "bank": "ING",
@@ -10,13 +49,35 @@
       "published": "2026-12-24",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/structuring-and-advisory-corporate-finance-wb-iv/3121/47873531008",
-      "description": "A major Dutch multinational bank headquartered in Amsterdam, serving over 40 million customers worldwide. ING is one of the Netherlands' largest employers in financial services, recognised for its digital innovation, direct banking model, and strong presence in both retail and wholesale banking.",
-      "skills": [],
+      "description": "Leads M&A transactions for corporate clients, entrepreneurs and financial sponsors. Suits a finance professional with at least five years of experience in investment banking or corporate finance, strong valuation and financial modelling skills, and experience managing transactions and junior team members.",
+      "skills": [
+        "M&A advisory",
+        "financial modelling",
+        "valuation",
+        "accounting",
+        "project management",
+        "client relationships"
+      ],
       "source": "ING",
       "employer": "ING",
       "verifiedOfficialLink": true,
-      "gist": null,
-      "facts": {}
+      "gist": "Leads M&A transactions for corporate clients, entrepreneurs and financial sponsors. Suits a finance professional with at least five years of experience in investment banking or corporate finance, strong valuation and financial modelling skills, and experience managing transactions and junior team members.",
+      "facts": {
+        "seniority": null,
+        "posting_language": "en",
+        "dutch_required": true,
+        "visa_or_relocation_support": null,
+        "work_mode": null,
+        "salary": null,
+        "skills": [
+          "M&A advisory",
+          "financial modelling",
+          "valuation",
+          "accounting",
+          "project management",
+          "client relationships"
+        ]
+      }
     },
     {
       "id": "39ca055a9a63",
@@ -52,43 +113,6 @@
           "leadership",
           "banking products",
           "balance sheet dynamics"
-        ]
-      }
-    },
-    {
-      "id": "7ee0546c56d1",
-      "bank": "ING",
-      "title": "Internship -  HR People Analytics",
-      "location": "Netherlands, Amsterdam",
-      "level": "intern",
-      "published": "2026-12-22",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/internship-hr-people-analytics/3121/47997022656",
-      "description": "Supports a people analytics team in various projects, including product development, analysis, and business partnering. Suits a student in their final year of a Bachelor's or Master's studies, preferably with knowledge of HR processes and trends, and strong analytical, planning, and communication skills.",
-      "skills": [
-        "analysis",
-        "planning",
-        "organisation",
-        "communication",
-        "Microsoft Office"
-      ],
-      "source": "ING",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": "Supports a people analytics team in various projects, including product development, analysis, and business partnering. Suits a student in their final year of a Bachelor's or Master's studies, preferably with knowledge of HR processes and trends, and strong analytical, planning, and communication skills.",
-      "facts": {
-        "seniority": "intern",
-        "posting_language": "en",
-        "dutch_required": null,
-        "visa_or_relocation_support": null,
-        "work_mode": "hybrid",
-        "salary": "785 EUR per week",
-        "skills": [
-          "analysis",
-          "planning",
-          "organisation",
-          "communication",
-          "Microsoft Office"
         ]
       }
     },
@@ -167,45 +191,6 @@
       }
     },
     {
-      "id": "402408833dbd",
-      "bank": "ING",
-      "title": "Head of FCC Advisory & Control and Escalations",
-      "location": "Netherlands, Amsterdam",
-      "level": "Not specified",
-      "published": "2026-11-10",
-      "deadline": "",
-      "url": "https://careers.ing.com/en/job/amsterdam/head-of-fcc-advisory-and-control-and-escalations/3121/39820921920",
-      "description": "Leads a team of 44 in financial crime compliance, shaping governance and making high-impact decisions. Suits a senior FCC leader with 15+ years of experience in compliance, risk management or a related field, and strong skills in stakeholder management and communication.",
-      "skills": [
-        "financial crime compliance",
-        "governance",
-        "data analysis",
-        "AI/ML",
-        "stakeholder management",
-        "communication"
-      ],
-      "source": "ING",
-      "employer": "ING",
-      "verifiedOfficialLink": true,
-      "gist": "Leads a team of 44 in financial crime compliance, shaping governance and making high-impact decisions. Suits a senior FCC leader with 15+ years of experience in compliance, risk management or a related field, and strong skills in stakeholder management and communication.",
-      "facts": {
-        "seniority": null,
-        "posting_language": "en",
-        "dutch_required": null,
-        "visa_or_relocation_support": null,
-        "work_mode": null,
-        "salary": null,
-        "skills": [
-          "financial crime compliance",
-          "governance",
-          "data analysis",
-          "AI/ML",
-          "stakeholder management",
-          "communication"
-        ]
-      }
-    },
-    {
       "id": "48050033408",
       "bank": "ING",
       "title": "Client Tax Expert | US Withholding, FATCA, CRS & CESOP",
@@ -265,6 +250,23 @@
       "published": "",
       "deadline": "",
       "url": "https://careers.ing.com/en/job/amsterdam/stage-klantcommunicatie-jeugd-and-beleggen/3121/41138339968",
+      "description": "",
+      "skills": [],
+      "source": "ING official careers listing",
+      "employer": "ING",
+      "verifiedOfficialLink": true,
+      "gist": null,
+      "facts": {}
+    },
+    {
+      "id": "47997022656",
+      "bank": "ING",
+      "title": "Internship - HR People Analytics",
+      "location": "Netherlands",
+      "level": "Not specified",
+      "published": "",
+      "deadline": "",
+      "url": "https://careers.ing.com/en/job/amsterdam/internship-hr-people-analytics/3121/47997022656",
       "description": "",
       "skills": [],
       "source": "ING official careers listing",
@@ -1077,7 +1079,7 @@
     {
       "bank": "ING",
       "status": "ok",
-      "count": 6,
+      "count": 5,
       "source": "GigSignal public jobs API"
     },
     {
@@ -1089,7 +1091,7 @@
     {
       "bank": "ING official careers page",
       "status": "ok",
-      "count": 31,
+      "count": 32,
       "source": "https://careers.ing.com/en/location/netherlands-jobs/2618/2750405/2/en/en/search-jobs",
       "detail": "Checked 3 listing page(s); pagination follows visible Next links, subject to employer page markup."
     },
